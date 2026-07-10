@@ -111,3 +111,63 @@ MIT License
 - ⏳ Clustering
 - ⏳ Cell annotation
 - ⏳ miRNA target signature validation
+
+# Notebook 04 – Batch Correction & Clustering
+
+## Objective
+
+This notebook performs batch correction and unsupervised clustering of the integrated thyroid single-cell RNA-seq dataset.
+
+## Workflow
+
+QC-filtered data
+↓
+Highly Variable Genes
+↓
+PCA
+↓
+Harmony Batch Correction
+↓
+Neighborhood Graph
+↓
+UMAP
+↓
+Leiden Clustering
+
+## Methods
+
+Batch correction:
+- Harmony
+
+Batch variable:
+- sample_id
+
+Dimensionality reduction:
+- PCA (30 PCs)
+
+Neighborhood graph:
+- n_neighbors = 15
+
+Visualization:
+- UMAP
+
+Clustering:
+- Leiden algorithm
+- Resolution = 0.5
+
+## Output
+
+Processed AnnData object
+
+data/processed/thyroid_clustered.h5ad
+
+## Results
+
+Number of cells:
+192,175
+
+Number of genes:
+3,000 HVGs
+
+Number of clusters:
+12
