@@ -97,3 +97,17 @@ signatures/
 
 MIT License
 
+## Current Progress
+
+- ✅ Project structure
+- ✅ Dataset downloaded
+- ✅ Multi-sample loading
+- ✅ Metadata integration
+- ✅ AnnData generation
+- ✅ Quality control
+- ⏳ Normalization
+- ⏳ Highly variable gene selection
+- ⏳ Batch correction (Harmony)
+- ⏳ Clustering
+- ⏳ Cell annotation
+- ⏳ miRNA target signature validation
