@@ -171,3 +171,32 @@ Number of genes:
 
 Number of clusters:
 12
+
+## Cell Type Annotation
+
+Cell type annotation was performed using canonical marker genes visualized in a Scanpy DotPlot. Marker expression patterns identified the major cellular populations present in the dataset.
+
+### Annotated Cell Populations
+
+| Leiden Cluster | Predicted Cell Type | Representative Marker Genes |
+|----------------|---------------------|-----------------------------|
+| 0 | T cells | CD3D, CD3E, TRBC1, IL7R |
+| 1 | Tumor epithelial cells | TG, PAX8, EPCAM, KRT19 |
+| 2 | Cytotoxic T / NK-like cells | CD3D, CD3E, TRBC1, NKG7, GNLY, PRF1 |
+| 3 | B cells | MS4A1, CD79A, CD74 |
+| 4 | Macrophages | LST1, TYROBP, FCER1G |
+| 5 | Activated T cells | CD3D, CD3E, TRBC1 |
+| 6 | Fibroblasts | COL1A1, COL1A2, DCN, LUM |
+| 7 | Endothelial cells | PECAM1, VWF, KDR |
+| 8 | Unassigned / Transitional cells | Weak expression of TYROBP, MZB1, IGKC |
+| 9 | Tumor epithelial subpopulation | TG, TPO, PAX8, EPCAM |
+| 10 | Plasma cells | MZB1, JCHAIN, IGKC |
+| 11 | Tumor epithelial subpopulation | TG, PAX8, EPCAM, KRT19 |
+
+### Summary
+
+The dataset contains multiple cell populations representing both malignant epithelial cells and components of the tumor microenvironment. Three epithelial tumor subpopulations (clusters 1, 9, and 11) were identified based on thyroid epithelial markers (**TG, PAX8, EPCAM,** and **KRT19**), suggesting transcriptional heterogeneity among tumor cells.
+
+Immune cell populations include conventional **T cells**, **activated/cytotoxic T cells**, **B cells**, **plasma cells**, and **macrophages**. In addition, **fibroblasts** and **endothelial cells** were identified as major stromal populations. Cluster 8 exhibited weak and mixed marker expression and remains provisionally annotated as an unassigned/transitional population pending further marker gene analysis.
+
+> **Note:** Cell type annotations are preliminary and were assigned based on canonical marker gene expression. Final annotation should be validated using differential expression analysis (e.g., `sc.tl.rank_genes_groups`) and, where appropriate, automated annotation tools such as SingleR, CellTypist, or Azimuth.
